@@ -1,0 +1,25 @@
+# Build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+out/
+
+# OS-specific (you're on Ubuntu, 1 teammate on Windows — keep both out)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env / secrets — never commit real credentials
+.env
+application-local.properties
+
+# Logs
+*.log
+src/main/resources/application.properties
