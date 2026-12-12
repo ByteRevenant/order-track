@@ -6,6 +6,7 @@ package com.ordertrack.common;
  * also reads and writes it. Do not add a transition here without
  * updating OrderService's transition-validation logic.
  */
+//first contribution to collaborative project
 public enum OrderStatus {
     CONFIRMED,
     PREPARING,
